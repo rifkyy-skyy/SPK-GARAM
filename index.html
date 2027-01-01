@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard Sistem Pendukung Keputusan Rantai Pasok Garam">
+  <title>SALT SUPPLY | Sistem Rantai Pasok Garam</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">S</div><div><strong>SALT SUPPLY</strong><small>SUPPLY CHAIN SYSTEM</small></div></div>
+    <div class="nav-label">MENU UTAMA</div>
+    <nav>
+      <a class="nav-link active" href="#dashboard" data-page="dashboard"><span>▦</span> Dashboard</a>
+      <a class="nav-link" href="#dinamik" data-page="dinamik"><span>⌁</span> Sistem Dinamik</a>
+      <a class="nav-link" href="#produksi" data-page="produksi"><span>▤</span> Data Produksi</a>
+      <a class="nav-link" href="#spk" data-page="spk"><span>◇</span> Perhitungan SPK</a>
+      <a class="nav-link" href="#laporan" data-page="laporan"><span>▧</span> Laporan</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="status-dot"></div><div><b>Sistem siap digunakan</b><small>Prototype lokal · v1.0</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button><div class="breadcrumb">Workspace <span>/</span> <b id="crumb">Dashboard</b></div><div class="top-right"><span class="live-dot"></span><span>Mode Pengembangan</span><div class="avatar">R</div></div></header>
+    <section class="content" id="dashboardPage">
+      <div class="welcome-row"><div><div class="eyebrow">SISTEM PENDUKUNG KEPUTUSAN</div><h1>Dashboard Rantai Pasok Garam</h1><p class="subtitle">Pantau kondisi produksi dan alur persediaan garam di wilayah Pamekasan, Madura.</p></div><div class="date-chip">◷ &nbsp; 1 Januari 2027</div></div>
+      <div class="hero"><div class="hero-copy"><span class="hero-tag">SALT SUPPLY MANAGEMENT</span><h2>Mengelola produksi.<br><em>Menguatkan rantai pasok.</em></h2><p>Platform pemantauan dan pendukung keputusan untuk membantu analisis produksi, persediaan, serta distribusi garam.</p><button class="primary-btn" id="startBtn">Jelajahi sistem <span>→</span></button></div><div class="hero-art"><div class="sun"></div><div class="salt-hill hill-one"></div><div class="salt-hill hill-two"></div><div class="water-line"></div><div class="art-caption">PAMEKASAN · MADURA</div></div></div>
+      <div class="section-heading"><div><h3>Ringkasan Sistem</h3><p>Ikhtisar modul utama dalam pengembangan</p></div><span class="soft-pill">● Prototype</span></div>
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span>Data Produksi</span><span class="stat-icon blue">▤</span></div><strong>—</strong><small>Belum ada data input</small><div class="stat-foot">Menunggu data lapangan</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Persediaan Garam</span><span class="stat-icon teal">▣</span></div><strong>—</strong><small>Belum dihitung</small><div class="stat-foot">Terhubung ke model dinamik</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Alternatif SPK</span><span class="stat-icon gold">◇</span></div><strong>0</strong><small>Alternatif belum dimasukkan</small><div class="stat-foot">Metode MCDM: PROMETHEE</div></article>
+        <article class="stat-card"><div class="stat-top"><span>Status Simulasi</span><span class="stat-icon purple">⌁</span></div><strong class="status-text">Persiapan</strong><small>Model SFD Vensim</small><div class="stat-foot">Menunggu persamaan final</div></article>
+      </div>
+      <div class="bottom-grid"><article class="panel progress-panel"><div class="panel-heading"><div><h3>Progres Pengembangan</h3><p>Tahapan pembangunan sistem</p></div><span class="progress-number">01 / 05</span></div><div class="progress-track"><div class="progress-fill"></div></div><div class="progress-labels"><span>Dashboard awal</span><b>Struktur dasar selesai</b></div><div class="next-step"><div class="next-icon">⌁</div><div><b>Langkah berikutnya</b><small>Membangun halaman Sistem Dinamik dan menyiapkan integrasi persamaan SFD dari Vensim.</small></div><button class="arrow-btn" data-go="dinamik">→</button></div></article>
+      <article class="panel modules-panel"><div class="panel-heading"><div><h3>Modul Sistem</h3><p>Akses fitur utama</p></div></div><button class="module-row" data-go="dinamik"><span class="module-icon teal">⌁</span><span><b>Sistem Dinamik</b><small>Input variabel & simulasi</small></span><span class="module-arrow">↗</span></button><button class="module-row" data-go="spk"><span class="module-icon gold">◇</span><span><b>Perhitungan SPK</b><small>Analisis alternatif pemasok</small></span><span class="module-arrow">↗</span></button><button class="module-row" data-go="produksi"><span class="module-icon blue">▤</span><span><b>Data Produksi</b><small>Kelola data produksi garam</small></span><span class="module-arrow">↗</span></button></article></div>
+      <footer>© 2027 <b>SALT SUPPLY</b> · Sistem Pendukung Keputusan Rantai Pasok Garam</footer>
+    </section>
+    <section class="content placeholder-page" id="otherPage" hidden><div class="eyebrow">SALT SUPPLY MODULE</div><h1 id="otherTitle">Halaman</h1><p class="subtitle" id="otherDesc">Modul sedang disiapkan.</p><div class="placeholder-card"><div class="placeholder-symbol">⌁</div><h2>Modul dalam pengembangan</h2><p>Struktur dashboard sudah tersedia. Tahap berikutnya adalah membangun fitur halaman ini secara bertahap.</p><button class="primary-btn" data-go="dashboard">Kembali ke dashboard <span>→</span></button></div></section>
+  </main>
+</body>
+</html>
